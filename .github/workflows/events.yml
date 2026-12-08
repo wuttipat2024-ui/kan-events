@@ -1,0 +1,36 @@
+name: ดึงข่าวงานกาญจนบุรี
+
+on:
+  schedule:
+    - cron: "17 22 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: events-feed
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: ดึงข่าว
+        run: python fetch_events.py
+      - name: บันทึกถ้ามีการเปลี่ยน
+        run: |
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          git add events-pending.json
+          if git diff --cached --quiet; then
+            echo "ไม่มีการเปลี่ยน"
+          else
+            git commit -m "อัปเดตรายการข่าวงาน"
+            git push
+          fi
