@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:14:46Z",
+ "updated": "2026-12-09T06:45:11Z",
  "sourcesOk": 3,
  "sourcesTotal": 3,
  "items": [
@@ -11,8 +11,19 @@
    "to": "2026-12-12",
    "dateFound": true,
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rMjNSTmFQNk1oUWR2bW9IdW9TT0lBellJWWotMjlheE9NTUJjaXFPZDhGNzJrM3QyMTRrY3lNdUQtazNaT1ZILXI2ZjF6R1RJcWFmTg?oc=5",
-   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
    "pub": "2026-12-04"
+  },
+  {
+   "id": "ecf7091051",
+   "title": "กาญจนบุรี : ประชุมเตรียมความพร้อมการจัดงาน Thailand UFO Days Trilogy ระหว่างวันที่ 25 - 27 ธันวาคม 2569 ณ โรงงานกระดาษไทยกาญจนบุรี - ทอล์คนิวส์ ออนไลน์",
+   "summary": "",
+   "from": "2026-12-25",
+   "to": "2026-12-27",
+   "dateFound": true,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zRUlhNXZzazZyQWZYUVFlRHVVZG16T1dEZ2VXWmpyN3BmMS16dEI0OTdQUms3NW1jUFhlSC1RYlF5NnNEMmEtdVV5aEVralQ0My13Ug?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-12-08"
   },
   {
    "id": "f0597c5b48",
@@ -70,17 +81,6 @@
    "pub": "2026-12-03"
   },
   {
-   "id": "c0cd324172",
-   "title": "ททท.ชวนเที่ยว “ปล่อยใจ 2” เทศกาลสุขภาพกายใจ ผสานศิลปะ ดนตรี ที่กาญจนบุรี - สยามรัฐ",
-   "summary": "",
-   "from": "",
-   "to": "",
-   "dateFound": false,
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqSndkeGxVOU91U1ZkSmptSGhiMTN0UWpocVN1azRKaUFUenVGT3Z6VGo2UEVSSEtUZlZUUDdsZzB1ZnkxaUc0YkJiUV9oX1U?oc=5",
-   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
-   "pub": "2026-12-04"
-  },
-  {
    "id": "4ecc8bfd21",
    "title": "กาญจนบุรี : รัฐมนครีสำนักนายกฯ เปิดงาน “วิ่งสามเขา RUN & TRAIL” กาญจนบุรี รวมพลังชุมชน กีฬา วัฒนธรรม และความบันเทิง - ทอล์คนิวส์ ออนไลน์",
    "summary": "",
@@ -89,17 +89,6 @@
    "dateFound": false,
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcXZhcHE4VUJnQ2R3cmNGLTRPMVBvc2JfdFZWS0s2NVZuREdjdnA3NXNUcXZjQjdrLS16V1VOZDJLc0JsYWtiM1BZQzB5OFpMUmRwcw?oc=5",
    "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
-   "pub": "2026-12-07"
-  },
-  {
-   "id": "121f23a184",
-   "title": "กาญจนบุรี : คึกคักจัด “วิ่งสามเขา RUN & TRAIL” ชวนท้าทาย 4 ระยะ เชื่อมกีฬาและท่องเที่ยวชุมชน - ทอล์คนิวส์ ออนไลน์",
-   "summary": "",
-   "from": "",
-   "to": "",
-   "dateFound": false,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fNVFfQzJRMm02WkR6TFJyTk14ZUxxTWZDTU1mTDdmdDBQRVN1SFd0Sk5qc0hKTTdpZFRZa3hCemxKT1M3OWd3d0hscGM1dXVfTGNjVA?oc=5",
-   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
    "pub": "2026-12-07"
   }
  ]
