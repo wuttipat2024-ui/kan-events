@@ -1,19 +1,8 @@
 {
- "updated": "2026-12-12T11:51:58Z",
+ "updated": "2026-12-13T09:40:33Z",
  "sourcesOk": 3,
  "sourcesTotal": 3,
  "items": [
-  {
-   "id": "ef01c9a0f5",
-   "title": "กาญจนบุรี : ททท. ชวนสัมผัสความสุข เติมพลังชีวิตกับ “ปล่อยใจ 2” เทศกาลแห่งสุขภาพกายใจ ผสานศิลปะ ดนตรี อาหาร และกาแฟ 11–12 ธันวาคม 2569 ที่กาญจนบุรี - ทอล์คนิวส์ ออนไลน์",
-   "summary": "",
-   "from": "2026-12-11",
-   "to": "2026-12-12",
-   "dateFound": true,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rMjNSTmFQNk1oUWR2bW9IdW9TT0lBellJWWotMjlheE9NTUJjaXFPZDhGNzJrM3QyMTRrY3lNdUQtazNaT1ZILXI2ZjF6R1RJcWFmTg?oc=5",
-   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
-   "pub": "2026-12-04"
-  },
   {
    "id": "f0597c5b48",
    "title": "กาญจนบุรีจัดใหญ่ “นั่งเล่นกาญ Music Festival ครั้งที่ 2” ขน 9 ศิลปินดังขึ้นเวที 16 ม.ค. 70 คาดคนร่วมงานทะลุหมื่น - ผู้จัดการออนไลน์",
@@ -90,6 +79,17 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BYTFCWUNfc1lGZG9fYUFsTjk3bUp1bFU2cUlLYzl3djdsMWsyUlUwTjJWc0lRWWMtZ280Z0wxMzQxN255SExR?oc=5",
    "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
    "pub": "2026-12-12"
+  },
+  {
+   "id": "990dd8b8cc",
+   "title": "กาญจนบุรี : มณฑลทหารบกที่ 17 จัดงานแถลงข่าวประชาสัมพันธ์กิจกรรม “วิ่งรำลึกเกียรติภูมิทุ่งลาดหญ้า ครั้งที่ 2” (THUNG LAT YA REMEMBRANCE RUN 2) ภายใต้แนวคิด “วิ่งด้วยใจ...รำลึกด้วยศรัทธา” - ทอล์คนิวส์ ออนไลน์",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HR0pualdQUDZHWS1xLVpzOWJrUk1FUjYyMzdjUlFxVXZ2X25XYmZMVFVaVHJ4NlVhOUkzTGhNSEdmSzduZ1BrQXRoMC1mMV9yNGtRMQ?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-12-13"
   }
  ]
 }
