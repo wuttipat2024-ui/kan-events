@@ -1,19 +1,8 @@
 {
- "updated": "2026-12-16T09:51:01Z",
+ "updated": "2026-12-17T02:24:22Z",
  "sourcesOk": 3,
  "sourcesTotal": 3,
  "items": [
-  {
-   "id": "ecf7091051",
-   "title": "กาญจนบุรี : ประชุมเตรียมความพร้อมการจัดงาน Thailand UFO Days Trilogy ระหว่างวันที่ 25 - 27 ธันวาคม 2569 ณ โรงงานกระดาษไทยกาญจนบุรี - ทอล์คนิวส์ ออนไลน์",
-   "summary": "",
-   "from": "2026-12-25",
-   "to": "2026-12-27",
-   "dateFound": true,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zRUlhNXZzazZyQWZYUVFlRHVVZG16T1dEZ2VXWmpyN3BmMS16dEI0OTdQUms3NW1jUFhlSC1RYlF5NnNEMmEtdVV5aEVralQ0My13Ug?oc=5",
-   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
-   "pub": "2026-12-08"
-  },
   {
    "id": "f0597c5b48",
    "title": "กาญจนบุรีจัดใหญ่ “นั่งเล่นกาญ Music Festival ครั้งที่ 2” ขน 9 ศิลปินดังขึ้นเวที 16 ม.ค. 70 คาดคนร่วมงานทะลุหมื่น - ผู้จัดการออนไลน์",
@@ -24,6 +13,17 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Rb2VEa25mYTNFdGg5ZW9iY2JpY2lCTktXYkY5ekl3Z25PUmYzcXFMYmFZeWVTcGlSZ3NEZ2Y0Z1FzckMzN3lyTkdmNXhXcFVTbk1jNGc5akNuemZ3?oc=5",
    "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
    "pub": "2026-12-01"
+  },
+  {
+   "id": "7c2a2f6e70",
+   "title": "ตม.กาญจนบุรีบุกตรวจที่พักคนงานกลางเมือง รวบ 40 ราย พบต่างด้าวผิดกฎหมาย–โอเวอร์สเตย์ - ผู้จัดการออนไลน์",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0Z1VYT2NkaUhFa3Axalpjc0FsajhxU3FnbUp0S0ctS0hZZXJ5M2RZdW85aThoTlJZUk5VYlpWTG9TTzNQNDgwT0FWN0prWVR2LWJqMjgxcmpoRmty?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-11-26"
   },
   {
    "id": "6c38d0cbb6",
@@ -57,17 +57,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BQUxwUFp1VkdkTWNlWFhTMEkxX2JnRUcybThtUjA5RWp0eEFMZ3ByNDJNZ29saGJNRUVCTHJxV2pqSXBaRWNmOEhyUFhVTzZaeUFOeFNTWE1rdTdQ?oc=5",
    "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
    "pub": "2026-12-03"
-  },
-  {
-   "id": "121f23a184",
-   "title": "กาญจนบุรี : คึกคักจัด “วิ่งสามเขา RUN & TRAIL” ชวนท้าทาย 4 ระยะ เชื่อมกีฬาและท่องเที่ยวชุมชน - ทอล์คนิวส์ ออนไลน์",
-   "summary": "",
-   "from": "",
-   "to": "",
-   "dateFound": false,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fNVFfQzJRMm02WkR6TFJyTk14ZUxxTWZDTU1mTDdmdDBQRVN1SFd0Sk5qc0hKTTdpZFRZa3hCemxKT1M3OWd3d0hscGM1dXVfTGNjVA?oc=5",
-   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
-   "pub": "2026-12-07"
   },
   {
    "id": "24b5577907",
