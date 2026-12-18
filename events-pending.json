@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:24:22Z",
+ "updated": "2026-12-18T01:29:26Z",
  "sourcesOk": 3,
  "sourcesTotal": 3,
  "items": [
@@ -66,8 +66,19 @@
    "to": "",
    "dateFound": false,
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMMHkzYlJZZkp2RTE0aTdZeEt4bGFQUlJqYXRMTHk2MnlNLWZDWnVQeVFSdUdDTzJ5U0hFbnEyZWEzTDRxdlcwRXNSTWlWa3FWS3U4aHZlZE16S2c5TUFJVw?oc=5",
-   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
    "pub": "2026-12-15"
+  },
+  {
+   "id": "d7f91035f5",
+   "title": "กาญจนบุรีผนึก 15 หน่วยงาน Kick Off รณรงค์ป้องกันไฟป่า–PM2.5 รับมือฤดูแล้ง ตั้งเป้าลดจุดความร้อน - ผู้จัดการออนไลน์",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yOTNSeHFVN1R5cnRFdzZGTTZUZjNWam1qeXVQLURTRzAwZXU3VDJyQzFLWk9nd28wR2l4dkRLY3NSeV9ja0d0QWhBU2FIUGNKdXZrNlRwdHlCUFdX?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-12-17"
   }
  ]
 }
