@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:16:54Z",
+ "updated": "2026-12-20T00:56:25Z",
  "sourcesOk": 3,
  "sourcesTotal": 3,
  "items": [
@@ -13,17 +13,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Rb2VEa25mYTNFdGg5ZW9iY2JpY2lCTktXYkY5ekl3Z25PUmYzcXFMYmFZeWVTcGlSZ3NEZ2Y0Z1FzckMzN3lyTkdmNXhXcFVTbk1jNGc5akNuemZ3?oc=5",
    "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
    "pub": "2026-12-01"
-  },
-  {
-   "id": "31dcb46165",
-   "title": "กาญจนบุรี : เปิดแถลงข่าวชกมวย “ศึกวิสุทธรังษีซูเปอร์ไฟต์” อดีตสส.ชูศักดิ์ แม้นทิม ประธานการจัดมวย ฉลอง 122 ปี โรงเรียนวิสุทธรังษี กาญจนบุรี งานนี้เปิดชมฟรี 23 ม.ค. 70 นี้ - ทอล์คนิวส์ ออนไลน์",
-   "summary": "",
-   "from": "2027-01-23",
-   "to": "2027-01-23",
-   "dateFound": true,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11THRPMjRETDFfRllIc2xPZ0s2ZEltcDViX0VYc0FwMC1KcFo4NjJSUmFzRktiSDEyYWdmazhEbkpYbFFsNHhKcENRX0hhaWtUd3NTZw?oc=5",
-   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
-   "pub": "2026-12-18"
   },
   {
    "id": "7c2a2f6e70",
@@ -77,7 +66,7 @@
    "to": "",
    "dateFound": false,
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMMHkzYlJZZkp2RTE0aTdZeEt4bGFQUlJqYXRMTHk2MnlNLWZDWnVQeVFSdUdDTzJ5U0hFbnEyZWEzTDRxdlcwRXNSTWlWa3FWS3U4aHZlZE16S2c5TUFJVw?oc=5",
-   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
    "pub": "2026-12-15"
   },
   {
@@ -90,6 +79,39 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3M2RZdFczcGFXQmhDY0hiUkFMRk5RTW02ODhNWFp2MVdUOG1YTUFMRm9kekhVVVM0bFM0dm12Z1dFRzFZMkNMSlVOdnZoYkdxWGs3Ug?oc=5",
    "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
    "pub": "2026-12-18"
+  },
+  {
+   "id": "db6b263aa9",
+   "title": "กาญจนบุรี - ผู้ว่าฯกาญจน์ ประธานเปิดงานสืบสานงานประจำปี ตักบาตรพระ 10,000 รูป ครบรอบ 195 ปี พุทธศาสนิกชนหลายหมื่นคน ร่วมงาน - www.topnews.co.th",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54NGFSbDNtNjJJUnM0WjVEeW5fNmtpUjBISTdEeWxtcGNjOTMwNTAzZFFkcnd2NUhuMWRieVdmaXJGQzVGUmJpNFBERnZyOU0?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-12-19"
+  },
+  {
+   "id": "17a0b509e6",
+   "title": "วัดพระธรรมกายผนึกกำลังจัดตักบาตรพระ 10,000 รูป ชูงานบุญใหญ่เมืองกาญจน์ - 77 ข่าวเด็ด",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZbEZqYWM2M0MzbERjMEZESFA0ZExwOFdMYkxGTWhMb0Jud2ItcFFQSXEwaEN4WlpVcTc1MTF1NF8xdnBBdkdUWFh6V1V1Nzl4aHFEVGlJZVAwdGtFUmVHYm5lTDdOZw?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-12-19"
+  },
+  {
+   "id": "a12a2c95bd",
+   "title": "วัดพระธรรมกายร่วมภาคีจัดตักบาตรพระ 10,000 รูป ททท.ชูงานบุญสำคัญเมืองกาญจน์ - มติชนออนไลน์",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MZFAzTmdIMkl4SjMyamx6S1VHOGJDLTNaMHpkSEIyRllQM09pclRPQW55b2NON1J4YjMyTmhObTM1UFhSTnlIMTlURFlLZ29CWmY2ZzZiTk5Bdw?oc=5",
+   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
+   "pub": "2026-12-19"
   }
  ]
 }
