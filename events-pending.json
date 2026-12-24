@@ -1,19 +1,8 @@
 {
- "updated": "2026-12-23T02:19:07Z",
+ "updated": "2026-12-24T02:37:55Z",
  "sourcesOk": 3,
  "sourcesTotal": 3,
  "items": [
-  {
-   "id": "4989815820",
-   "title": "กาญจนบุรี : เทศบาลตำบลทองผาภูมิ ชวนเที่ยวงานวันวานบ้านทองผาภูมิ ประจำปี 2570 ระหว่างวันที่ 30 ธันวาคม 2569 -1 มกราคม 2570 บริเวณถนนบุษปวณิช (ซอยธรรมะ) – ตลาดริมแควเมืองท่าขนุน อำเภอทองผาภูมิ จังหวัดกาญจนบุรี ชมท่าเรือบ้านท่าขนุนที่ใช้สัญจรในอดีต - ทอล์คนิวส์ ออนไลน์",
-   "summary": "",
-   "from": "2026-12-30",
-   "to": "2027-01-01",
-   "dateFound": true,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EcElOVmh6MUduWm5PWHh3dzlRU0lMX3FweFkzR0tWU3VaZ3F5SndzczVtd3lLdFBpOUVGNVQxUnRTTlQ0MjVJTkRGMHNfX09wNzBUcQ?oc=5",
-   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
-   "pub": "2026-12-22"
-  },
   {
    "id": "f0597c5b48",
    "title": "กาญจนบุรีจัดใหญ่ “นั่งเล่นกาญ Music Festival ครั้งที่ 2” ขน 9 ศิลปินดังขึ้นเวที 16 ม.ค. 70 คาดคนร่วมงานทะลุหมื่น - ผู้จัดการออนไลน์",
@@ -158,17 +147,6 @@
    "pub": "2026-12-19"
   },
   {
-   "id": "65cc337ce0",
-   "title": "กาญจนบุรี : คึกคักรวมพลังเหล่าฮีโร่ ออกวิ่งสร้างความสุข เปิดประสบการณ์การท่องเที่ยวครั้งใหม่กับ ULTRAMAN HERO RUN THAILAND สนามจังหวัดกาญจนบุรี - ทอล์คนิวส์ ออนไลน์",
-   "summary": "",
-   "from": "",
-   "to": "",
-   "dateFound": false,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CTGhTS2R4emZSbTFQYTBEMzFYRmFRSjBMMGE1VHc3RXlMczlpOFpielBWamgxSjE4NHdteDRpMkpDYzdiZXVqNTRTT0RRVlJqQ3czUg?oc=5",
-   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
-   "pub": "2026-12-20"
-  },
-  {
    "id": "e5754b3122",
    "title": "นายก อบจ.กาญจน์ เปิด ULTRAMAN HERO RUN THAILAND เหล่าฮีโร่ และนักวิ่ง ออกวิ่งอย่างมีความสุข ...บรรรยากาศสุดคึกคัก - www.topnews.co.th",
    "summary": "",
@@ -180,6 +158,17 @@
    "pub": "2026-12-20"
   },
   {
+   "id": "65cc337ce0",
+   "title": "กาญจนบุรี : คึกคักรวมพลังเหล่าฮีโร่ ออกวิ่งสร้างความสุข เปิดประสบการณ์การท่องเที่ยวครั้งใหม่กับ ULTRAMAN HERO RUN THAILAND สนามจังหวัดกาญจนบุรี - ทอล์คนิวส์ ออนไลน์",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CTGhTS2R4emZSbTFQYTBEMzFYRmFRSjBMMGE1VHc3RXlMczlpOFpielBWamgxSjE4NHdteDRpMkpDYzdiZXVqNTRTT0RRVlJqQ3czUg?oc=5",
+   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
+   "pub": "2026-12-20"
+  },
+  {
    "id": "a014311c37",
    "title": "กาญจนบุรี - ททท. ชวนเปิดประสบการณ์เหนือจินตนาการ! บุกเขตต้องห้าม ตามรอยปริศนา UFO ในงาน Thailand UFO Days Trilogy - www.topnews.co.th",
    "summary": "",
@@ -187,6 +176,17 @@
    "to": "",
    "dateFound": false,
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WUDc3N3lkTEx5Vm9hNWdIOGpLOWIyS2hWSXByaFJyTFF6Y2RyZmNRUjU0REVORzF6azFscGJOdGQ2Rld2cXgtRS12Z2Z5R28?oc=5",
+   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
+   "pub": "2026-12-22"
+  },
+  {
+   "id": "55c4e9d23d",
+   "title": "ททท. ต่อยอดกระแสฮิต “Thailand UFO Days” สู่ไตรภาคสุดยิ่งใหญ่ “Thailand UFO Days Trilogy” เปิดภารกิจบุกเขตต้องห้าม 25–27 ธ.ค. นี้ ณ โรงงานกระดาษไทย จ. กาญจนบุรี - siamturakij.com",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSEZnU2kxZUpOX2NIT2tkekh3MmQ3QURaZFI1eDRuMXhNeWlHeGo5TG9KS2wxZ20tdldtaUcwaXlIMnk1bFpFYkRGMndwN1gxVlJZUmNIbExJa3lVZ1kxaWZmMGYybUowU2tRbDQ1aUl5ZF94N2VqNVN6RUR4Y25DeFB1NGFiWmkybW4tTlZyX2JHcXJFUjM5SlVFV21nbjNOUF9kRFY2b1R0RWp4RVpRMVMtOU1NMW1Lc1lHOUNRM2phYkF3TnNWZ0VrUnJFaWp0a285MmZ3MFhLWkdVVHZ4djh1NExwUkRqQTZpZUVweFVDYVF1OHl5NnoyTXlVY1hUU2Y0SVAyZkx4ZmpYajkybFUxVV9XVG9vU1ZmT0d4bndXQTg?oc=5",
    "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
    "pub": "2026-12-22"
   },
