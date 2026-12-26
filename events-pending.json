@@ -1,19 +1,8 @@
 {
- "updated": "2026-12-25T02:34:36Z",
+ "updated": "2026-12-26T02:20:25Z",
  "sourcesOk": 3,
  "sourcesTotal": 3,
  "items": [
-  {
-   "id": "4989815820",
-   "title": "กาญจนบุรี : เทศบาลตำบลทองผาภูมิ ชวนเที่ยวงานวันวานบ้านทองผาภูมิ ประจำปี 2570 ระหว่างวันที่ 30 ธันวาคม 2569 -1 มกราคม 2570 บริเวณถนนบุษปวณิช (ซอยธรรมะ) – ตลาดริมแควเมืองท่าขนุน อำเภอทองผาภูมิ จังหวัดกาญจนบุรี ชมท่าเรือบ้านท่าขนุนที่ใช้สัญจรในอดีต - ทอล์คนิวส์ ออนไลน์",
-   "summary": "",
-   "from": "2026-12-30",
-   "to": "2027-01-01",
-   "dateFound": true,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EcElOVmh6MUduWm5PWHh3dzlRU0lMX3FweFkzR0tWU3VaZ3F5SndzczVtd3lLdFBpOUVGNVQxUnRTTlQ0MjVJTkRGMHNfX09wNzBUcQ?oc=5",
-   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
-   "pub": "2026-12-24"
-  },
   {
    "id": "f0597c5b48",
    "title": "กาญจนบุรีจัดใหญ่ “นั่งเล่นกาญ Music Festival ครั้งที่ 2” ขน 9 ศิลปินดังขึ้นเวที 16 ม.ค. 70 คาดคนร่วมงานทะลุหมื่น - ผู้จัดการออนไลน์",
@@ -24,17 +13,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Rb2VEa25mYTNFdGg5ZW9iY2JpY2lCTktXYkY5ekl3Z25PUmYzcXFMYmFZeWVTcGlSZ3NEZ2Y0Z1FzckMzN3lyTkdmNXhXcFVTbk1jNGc5akNuemZ3?oc=5",
    "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
    "pub": "2026-12-01"
-  },
-  {
-   "id": "31dcb46165",
-   "title": "กาญจนบุรี : เปิดแถลงข่าวชกมวย “ศึกวิสุทธรังษีซูเปอร์ไฟต์” อดีตสส.ชูศักดิ์ แม้นทิม ประธานการจัดมวย ฉลอง 122 ปี โรงเรียนวิสุทธรังษี กาญจนบุรี งานนี้เปิดชมฟรี 23 ม.ค. 70 นี้ - ทอล์คนิวส์ ออนไลน์",
-   "summary": "",
-   "from": "2027-01-23",
-   "to": "2027-01-23",
-   "dateFound": true,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11THRPMjRETDFfRllIc2xPZ0s2ZEltcDViX0VYc0FwMC1KcFo4NjJSUmFzRktiSDEyYWdmazhEbkpYbFFsNHhKcENRX0hhaWtUd3NTZw?oc=5",
-   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
-   "pub": "2026-12-24"
   },
   {
    "id": "6c38d0cbb6",
@@ -93,7 +71,7 @@
   },
   {
    "id": "24b5577907",
-   "title": "ตามรอยปริศนา UFO เปลี่ยนโรงงานกระดาษ กาญจนบุรี เป็นเขตต้องห้าม 25–27 ธ.ค. นี้ เข้าชมฟรี - Thairath",
+   "title": "ตามรอยปริศนา UFO เปลี่ยนโรงงานกระดาษ กาญจนบุรี เป็นเขตต้องห้าม 25–27 ธ.ค. นี้ เข้าชมฟรี - Thairath.co.th",
    "summary": "",
    "from": "",
    "to": "",
@@ -101,6 +79,17 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMMHkzYlJZZkp2RTE0aTdZeEt4bGFQUlJqYXRMTHk2MnlNLWZDWnVQeVFSdUdDTzJ5U0hFbnEyZWEzTDRxdlcwRXNSTWlWa3FWS3U4aHZlZE16S2c5TUFJVw?oc=5",
    "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
    "pub": "2026-12-15"
+  },
+  {
+   "id": "17a0b509e6",
+   "title": "วัดพระธรรมกายผนึกกำลังจัดตักบาตรพระ 10,000 รูป ชูงานบุญใหญ่เมืองกาญจน์ - 77 ข่าวเด็ด",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZbEZqYWM2M0MzbERjMEZESFA0ZExwOFdMYkxGTWhMb0Jud2ItcFFQSXEwaEN4WlpVcTc1MTF1NF8xdnBBdkdUWFh6V1V1Nzl4aHFEVGlJZVAwdGtFUmVHYm5lTDdOZw?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-12-19"
   },
   {
    "id": "a12a2c95bd",
@@ -158,6 +147,17 @@
    "pub": "2026-12-22"
   },
   {
+   "id": "55c4e9d23d",
+   "title": "ททท. ต่อยอดกระแสฮิต “Thailand UFO Days” สู่ไตรภาคสุดยิ่งใหญ่ “Thailand UFO Days Trilogy” เปิดภารกิจบุกเขตต้องห้าม 25–27 ธ.ค. นี้ ณ โรงงานกระดาษไทย จ. กาญจนบุรี - siamturakij.com",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSEZnU2kxZUpOX2NIT2tkekh3MmQ3QURaZFI1eDRuMXhNeWlHeGo5TG9KS2wxZ20tdldtaUcwaXlIMnk1bFpFYkRGMndwN1gxVlJZUmNIbExJa3lVZ1kxaWZmMGYybUowU2tRbDQ1aUl5ZF94N2VqNVN6RUR4Y25DeFB1NGFiWmkybW4tTlZyX2JHcXJFUjM5SlVFV21nbjNOUF9kRFY2b1R0RWp4RVpRMVMtOU1NMW1Lc1lHOUNRM2phYkF3TnNWZ0VrUnJFaWp0a285MmZ3MFhLWkdVVHZ4djh1NExwUkRqQTZpZUVweFVDYVF1OHl5NnoyTXlVY1hUU2Y0SVAyZkx4ZmpYajkybFUxVV9XVG9vU1ZmT0d4bndXQTg?oc=5",
+   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
+   "pub": "2026-12-22"
+  },
+  {
    "id": "f72a2f774e",
    "title": "มรภ.กาญจนบุรี ร่วมพิธีเปิดการแข่งขันทักษะวิชาการพร้อมรับมอบธงเพื่อเป็นเจ้าภาพในปีถัดไป - www.topnews.co.th",
    "summary": "",
@@ -167,17 +167,6 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSmRzc245VWgyOTdYLTNOSDZyYWdqR2tnSHdVYXh5U0tIaWF3TWVGSGZ0NDRSbHM0U2hjWERaTjdXTm91Q3VKRTJfaW5wamM?oc=5",
    "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
    "pub": "2026-12-22"
-  },
-  {
-   "id": "55c4e9d23d",
-   "title": "ททท. ต่อยอดกระแสฮิต “Thailand UFO Days” สู่ไตรภาคสุดยิ่งใหญ่ “Thailand UFO Days Trilogy” เปิดภารกิจบุกเขตต้องห้าม 25–27 ธ.ค. นี้ ณ โรงงานกระดาษไทย จ. กาญจนบุรี - siamturakij.com",
-   "summary": "",
-   "from": "",
-   "to": "",
-   "dateFound": false,
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSEZnU2kxZUpOX2NIT2tkekh3MmQ3QURaZFI1eDRuMXhNeWlHeGo5TG9KS2wxZ20tdldtaUcwaXlIMnk1bFpFYkRGMndwN1gxVlJZUmNIbExJa3lVZ1kxaWZmMGYybUowU2tRbDQ1aUl5ZF94N2VqNVN6RUR4Y25DeFB1NGFiWmkybW4tTlZyX2JHcXJFUjM5SlVFV21nbjNOUF9kRFY2b1R0RWp4RVpRMVMtOU1NMW1Lc1lHOUNRM2phYkF3TnNWZ0VrUnJFaWp0a285MmZ3MFhLWkdVVHZ4djh1NExwUkRqQTZpZUVweFVDYVF1OHl5NnoyTXlVY1hUU2Y0SVAyZkx4ZmpYajkybFUxVV9XVG9vU1ZmT0d4bndXQTg?oc=5",
-   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
-   "pub": "2026-12-23"
   },
   {
    "id": "c32b770d49",
@@ -191,15 +180,26 @@
    "pub": "2026-12-24"
   },
   {
-   "id": "06933caff7",
-   "title": "กาญจนบุรี : เตรียมพร้อมป้องกัน และแก้ไขปัญหาไฟป่า หมอกควัน และฝุ่น PM 2.5 ผวจ.กาญจน์ ร่วมกับกรมอุทยานฯ จับมือ 15 หน่วยงานจัดกิจกรรมรณรงค์ประชาสัมพันธ์ (Kick Off) บูรณาการทุกภาคส่วน เตรียมพร้อมรับมือสถานการณ์ช่วงฤดูแล้ง - ทอล์คนิวส์ ออนไลน์",
+   "id": "2fcd5cee87",
+   "title": "กาญจนบุรี สืบสานงานบุญประจำปี ตักบาตร 10,000 รูป ทำดีถวายพระพันปีหลวง - ทอล์คนิวส์ ออนไลน์",
    "summary": "",
    "from": "",
    "to": "",
    "dateFound": false,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3M2RZdFczcGFXQmhDY0hiUkFMRk5RTW02ODhNWFp2MVdUOG1YTUFMRm9kekhVVVM0bFM0dm12Z1dFRzFZMkNMSlVOdnZoYkdxWGs3Ug?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96eDZ1c3N3a0s5bngwcVJ0YTh2dmltM1BSbFVyTTRWZ2dwbkRkeHk2dVlkM0VfMUFPdENlelNNV0lUUUtFX2JtZlRIQzlZTVFSbHVENw?oc=5",
    "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
    "pub": "2026-12-24"
+  },
+  {
+   "id": "39ea4b0d09",
+   "title": "กาญจนบุรี : ผบก.ตำรวจกาญจน์ จัดกิจกรรมเสริมสร้างความสัมพันธ์\"ตำรวจกับสื่อมวลชนกาญจน์\"พร้อมร่วมส่งท้ายปีเก่าต้อนรับปีใหม่กับเทศกาลคริสต์มาส 2027 - ทอล์คนิวส์ ออนไลน์",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43MndvcHk1dVNZSGhXRlVDc1ZSTVBULWkyc3dRNzJTcUFUT1NJTUFhZ24yWW5JcUE0OUtaaXA5V2o2MS1HTE1Ec3g5WG5FU3ZQZk5RMw?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-12-25"
   }
  ]
 }
