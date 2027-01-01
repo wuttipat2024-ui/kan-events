@@ -1,19 +1,8 @@
 {
- "updated": "2026-12-31T02:41:41Z",
+ "updated": "2027-01-01T02:44:05Z",
  "sourcesOk": 3,
  "sourcesTotal": 3,
  "items": [
-  {
-   "id": "f0597c5b48",
-   "title": "กาญจนบุรีจัดใหญ่ “นั่งเล่นกาญ Music Festival ครั้งที่ 2” ขน 9 ศิลปินดังขึ้นเวที 16 ม.ค. 70 คาดคนร่วมงานทะลุหมื่น - ผู้จัดการออนไลน์",
-   "summary": "",
-   "from": "2027-01-16",
-   "to": "2027-01-16",
-   "dateFound": true,
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Rb2VEa25mYTNFdGg5ZW9iY2JpY2lCTktXYkY5ekl3Z25PUmYzcXFMYmFZeWVTcGlSZ3NEZ2Y0Z1FzckMzN3lyTkdmNXhXcFVTbk1jNGc5akNuemZ3?oc=5",
-   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
-   "pub": "2026-12-01"
-  },
   {
    "id": "928eedd3e2",
    "title": "ททท. ชวน “ปล่อยใจ 2” เทศกาลสุขภาพกายใจ ผสานศิลปะ ดนตรี อาหาร กาแฟ 11–12 ธ.ค.นี้ ที่กาญจนบุรี เข้าฟรี! - ผู้จัดการออนไลน์",
@@ -57,6 +46,17 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMMHkzYlJZZkp2RTE0aTdZeEt4bGFQUlJqYXRMTHk2MnlNLWZDWnVQeVFSdUdDTzJ5U0hFbnEyZWEzTDRxdlcwRXNSTWlWa3FWS3U4aHZlZE16S2c5TUFJVw?oc=5",
    "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
    "pub": "2026-12-15"
+  },
+  {
+   "id": "9705943329",
+   "title": "สืบสานงานบุญประจำปี ตักบาตร 10,000 รูปกาญจนบุรี ทำดีถวาย \"สมเด็จพระบรมราชชนนีพันปีหลวง\" - banmuang.co.th",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWR0wwN1VVd0xQcFNhM1ZHdE5WS1BuU1N3OG03Q2JQdmZoU2lEZVA4VE5EdFhobUlvNmdvMlA3ZUhkZTQySHpqeENDTDNiVHZrUlZRenNZUUZhTEdU?oc=5",
+   "source": "ข่าวกาญจนบุรี: กิจกรรมท่องเที่ยว",
+   "pub": "2026-12-19"
   },
   {
    "id": "55c4e9d23d",
@@ -136,17 +136,6 @@
    "pub": "2026-12-30"
   },
   {
-   "id": "2cfb7af6d5",
-   "title": "กาญจนบุรี : ช่วงเทศกาลส่งท้ายปีเก่าต้อนรับปีใหม่!! สภ.เมืองกาญจนบุรี ขานรับนโยบาย ผบช.ภ.7 ลงพื้นที่ตรวจสอบและแก้ไขจุดเสี่ยงบริเวณพื้นที่ก่อสร้างถนนแสงชูโต เตรียมความพร้อมรองรับการเดินทางช่วงเทศกาลปีใหม่ 2570 - ทอล์คนิวส์ ออนไลน์",
-   "summary": "",
-   "from": "",
-   "to": "",
-   "dateFound": false,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wMEJ6S3hTLVZKSW5XMkstQU1ZUHl4M1dqOUVvSS1feTdnOElPYzQ2emlZQ2FsY2o5ZG1POFJSUzJRSC1ma3ZvcnJJWDVRYTVjcHZpbw?oc=5",
-   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
-   "pub": "2026-12-30"
-  },
-  {
    "id": "b57de79006",
    "title": "พม.กาญจนบุรีจัดงานวันคนพิการสากล 2569 รวมพลังสร้าง “เมืองแห่งโอกาส” เชิดชูคนพิการต้นแบบ–เครือข่ายสนับสนุน พร้อมส่งเสริมการเข้าถึงบริการอย่างเท่าเทียม - สำนักข่าวบางกอกทูเดย์",
    "summary": "",
@@ -156,6 +145,50 @@
    "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQZDNYZHN2SFkyQ1c2cHlMb0tXU3UtZW10M0VzUDdLOXhxZE0tZUc4TFlETHpCbXNualZZRjFac2hpeF9aQzdYM001ZEZ4Zmd0blVqX0lQUUFmUHZuQjFUX2xnOWRxUGxiTmprM0JfVGhZeTItN1dGQk9Wd3E1ai0zbUppVkhXZEN6cFBuaC1LWXpZcmZIOUd3T1o1LU82bzF4akJDWGl2UVp0eTlCTW5BWmR1UG1WUEd5NWh1TjR3bzdFNHFVbzhMQlRuazhmWU1RU3JCNHpNcE5wWDdkVnJyRDZDMFFhY2locFM4enhKek5hUXNCVVlSWmdacTBQdl9odlZodUZZNklMLUVJd1dGLVEwVUlxWUNLTE5TeHZ4c3pZaUFNUmFFaXJxdGd0Y1NxZHo5N0hXTmlvWGVXTFU2R3lxbTBNWDlON0E?oc=5",
    "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
    "pub": "2026-12-30"
+  },
+  {
+   "id": "9741ddf292",
+   "title": "ผู้ว่าฯ กาญจนบุรี ลงพื้นที่ตรวจเยี่ยม 9 จุดตรวจ 3 อำเภอ ติดตามมาตรการป้องกันและลดอุบัติเหตุทางถนนช่วงเทศกาลปีใหม่ 2570 - กรมประชาสัมพันธ์",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03QTNpcUVrSGNtd0lSc3FpNDJ1SWNTNndhN3ZMNEpjM2I4c1BxZl9VakhUWFBGeTRyYTdCUkRSN2tWbGlCc3RUaFhkVDVJaUgwbnpyak9FZDAtOUtpS2YwSnVxeEJoWVhTQ2pMOVR4LUpLQkRsbGc?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-12-31"
+  },
+  {
+   "id": "6b001eb537",
+   "title": "กาญจนบุรี - รองผู้ว่าฯกาญจน์ พรรณวิภา ลงพื้นที่ตรวจเยี่ยมจุดตรวจและจุดบริการประชาชน ช่วงเทศกาลปีใหม่พื้นที่อำเภอเลาขวัญ ให้กำลังเจ้าหน้าที่ประจำจุดตรวจ - ทอล์คนิวส์ ออนไลน์",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56UkV5cXdSVjNhampsMFdsSDFhdXJrSWUwRkhCMUpCM3V5WXBfQUkwVlZ4ZV9WRklMb25jT3NRSlhJWTQybndHTk13RGlFT1dqSUROXw?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-12-31"
+  },
+  {
+   "id": "d8cc82b119",
+   "title": "ผู้การฯกาญจนบุรี สั่งตรวจเข้มเส้นทางชายแดนรับปีใหม่ 2570 สกัดยาเสพติด–แรงงานเถื่อน–แก๊งสแกมเมอร์ข้ามชาติ ย้ำรถหรูไม่เว้นตรวจสอบ - topnews.co.th",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85Z1NPazhEdmRlSTFLclhOT1l2UTNiZU15aFI1TkhVdk1WQ3J1TVYtX01NVkZCaW14d3VlQTllX1lGaVRQMjFVQTJKcDZmOXc?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-12-31"
+  },
+  {
+   "id": "22d1f7a5b2",
+   "title": "พม.กาญจนบุรี จัดใหญ่ “งานวันคนพิการสากล ประจำปี 2569” - สยามรัฐ",
+   "summary": "",
+   "from": "",
+   "to": "",
+   "dateFound": false,
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xazFveFJpYzk4XzdKeFdDQ1EycHd6cFFoUEpYbXlpaEJvWW5zYjFPN3hLUk15TWtiak9pR1dDLVRZVV81bUdlZDJHdjY0dUxiTDRndm9n?oc=5",
+   "source": "ข่าวกาญจนบุรี: งาน/เทศกาล",
+   "pub": "2026-12-31"
   }
  ]
 }
